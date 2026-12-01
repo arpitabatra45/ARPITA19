@@ -1,2 +1,1 @@
-# ARPITA19
-Hi I am Arpita!
+#Hi I am Arpita!
